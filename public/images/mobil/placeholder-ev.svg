@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+    <title id="title">Placeholder kendaraan EV Depok</title>
+    <desc id="desc">Ilustrasi desain, bukan foto kendaraan. Foto resmi belum tersedia.</desc>
+    <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0B1F3A"/>
+            <stop offset="0.62" stop-color="#102B52"/>
+            <stop offset="1" stop-color="#1769E8"/>
+        </linearGradient>
+        <linearGradient id="car" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#54A6FF" stop-opacity="0.92"/>
+            <stop offset="1" stop-color="#EAF2FF" stop-opacity="0.72"/>
+        </linearGradient>
+        <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+            <stop offset="0" stop-color="#54A6FF" stop-opacity="0.35"/>
+            <stop offset="1" stop-color="#54A6FF" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M48 0H0V48" fill="none" stroke="#EAF2FF" stroke-opacity="0.06" stroke-width="1"/>
+        </pattern>
+    </defs>
+    <rect width="1200" height="675" fill="url(#bg)"/>
+    <rect width="1200" height="675" fill="url(#grid)"/>
+    <rect width="1200" height="675" fill="url(#glow)"/>
+
+    <g opacity="0.5" fill="none" stroke="#54A6FF" stroke-width="1.5">
+        <path d="M80 520h1040"/>
+        <path d="M120 560h960" stroke-opacity="0.45"/>
+        <path d="M180 600h840" stroke-opacity="0.2"/>
+    </g>
+
+    <g transform="translate(600 330)">
+        <path d="M-330 44c0-22 17-39 39-39h56l52-74c14-20 37-32 62-32h176c25 0 48 12 62 32l52 74h56c22 0 39 17 39 39v34c0 13-10 23-23 23H-307c-13 0-23-10-23-23z" fill="url(#car)" opacity="0.16"/>
+        <path d="M-318 36c0-17 13-30 30-30h70l44-62c12-17 32-27 53-27h162c21 0 41 10 53 27l44 62h70c17 0 30 13 30 30v40c0 11-9 20-20 20H-298c-11 0-20-9-20-20z" fill="none" stroke="url(#car)" stroke-width="3"/>
+        <path d="M-160 6l34-46c8-11 21-18 35-18h122c14 0 27 7 35 18l34 46z" fill="#EAF2FF" opacity="0.1"/>
+        <circle cx="-188" cy="76" r="38" fill="#0B1F3A" stroke="#54A6FF" stroke-width="4"/>
+        <circle cx="-188" cy="76" r="14" fill="#54A6FF" opacity="0.5"/>
+        <circle cx="188" cy="76" r="38" fill="#0B1F3A" stroke="#54A6FF" stroke-width="4"/>
+        <circle cx="188" cy="76" r="14" fill="#54A6FF" opacity="0.5"/>
+        <path d="M-70 26h140" stroke="#54A6FF" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+        <path d="M-40 46h80" stroke="#54A6FF" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    </g>
+
+    <g font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif">
+        <text x="80" y="96" fill="#54A6FF" font-size="18" font-weight="700" letter-spacing="6">EV DEPOK</text>
+        <text x="80" y="176" fill="#FFFFFF" font-size="46" font-weight="800">Foto resmi belum tersedia</text>
+        <text x="80" y="216" fill="#EAF2FF" font-size="22" opacity="0.72">Ilustrasi desain, bukan foto kendaraan.</text>
+        <g transform="translate(80 588)">
+            <rect width="270" height="38" rx="19" fill="#EAF2FF" opacity="0.1"/>
+            <text x="135" y="25" text-anchor="middle" fill="#EAF2FF" font-size="14" font-weight="600" letter-spacing="2">PLACEHOLDER VISUAL</text>
+        </g>
+    </g>
+</svg>

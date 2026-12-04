@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 82 82" role="img" aria-labelledby="title">
+  <title id="title">EV DEPOK symbol</title>
+  <defs>
+    <linearGradient id="mark" x1="8" y1="6" x2="64" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2678F5"/>
+      <stop offset="1" stop-color="#0B2A55"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="35" y1="20" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B9E6FF"/>
+      <stop offset="1" stop-color="#55B7FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="82" height="82" rx="22" fill="url(#mark)"/>
+  <path d="M17 49.5 21.7 37c1.3-3.5 4.5-5.8 8.2-5.8h22.2c3.7 0 6.9 2.3 8.2 5.8L65 49.5v10.1c0 2.4-1.9 4.3-4.3 4.3h-3.1a4.2 4.2 0 0 1-4.2-4.2v-2.1H28.6v2.1a4.2 4.2 0 0 1-4.2 4.2h-3.1a4.3 4.3 0 0 1-4.3-4.3V49.5Z" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M24 43.3h34" stroke="#FFFFFF" stroke-width="2.7" stroke-linecap="round" opacity=".92"/>
+  <circle cx="27.5" cy="52.2" r="3.3" fill="#9BD8FF"/>
+  <circle cx="54.5" cy="52.2" r="3.3" fill="#9BD8FF"/>
+  <path d="m44.3 12.5-9.2 17h8.2l-5.1 15.8 15-21.7h-8.4l4.2-11.1Z" fill="url(#bolt)" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round"/>
+</svg>
